@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inam Ul Haq — Graphic Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --g:#C8A55A;--g2:#E6C97A;--g3:#8A6E35;--g4:#5A4520;
+  --ink:#060608;--ink2:#0E0E12;--ink3:#161619;--ink4:#1E1E22;--ink5:#2C2C32;
+  --w:#FAFAF8;--cream:#EDE8DF;--ash:#7A7A82;--fog:#3E3E46;
+  --fd:'Bebas Neue',sans-serif;--fs:'Cormorant Garamond',serif;--fm:'DM Mono',monospace;
+}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:var(--fs);font-size:16px;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:9990;opacity:.55}
+body{cursor:none}
+#cur{position:fixed;top:0;left:0;z-index:9999;width:8px;height:8px;background:var(--g);border-radius:50%;pointer-events:none;mix-blend-mode:screen;transition:width .2s,height .2s}
+#cur-r{position:fixed;top:0;left:0;z-index:9998;width:32px;height:32px;border:1px solid rgba(200,165,90,.45);border-radius:50%;pointer-events:none}
+a,button{cursor:none}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:500;display:flex;align-items:center;justify-content:space-between;padding:1.4rem 5rem;background:rgba(6,6,8,.75);backdrop-filter:blur(28px);border-bottom:1px solid rgba(200,165,90,.08)}
+.nav-logo{font-family:var(--fd);font-size:1.5rem;letter-spacing:.18em;color:var(--g);text-decoration:none}
+.nav-links{display:flex;gap:2.8rem;list-style:none}
+.nav-links a{font-family:var(--fm);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);text-decoration:none;transition:color .25s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-.25rem;left:0;right:0;height:1px;background:var(--g);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav-links a:hover{color:var(--g)}.nav-links a:hover::after{transform:scaleX(1)}
+.nav-cta{font-family:var(--fm);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:var(--g);padding:.55rem 1.4rem;text-decoration:none;transition:background .25s}
+.nav-cta:hover{background:var(--g2)}
+
+/* HERO */
+#hero{min-height:100vh;position:relative;display:flex;align-items:center;padding:8rem 5rem 5rem;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(120px);pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+.orb-1{width:600px;height:600px;background:radial-gradient(circle,rgba(200,165,90,.22),transparent 70%);top:-10%;right:-8%;animation-delay:0s}
+.orb-2{width:400px;height:400px;background:radial-gradient(circle,rgba(90,58,138,.18),transparent 70%);bottom:0%;left:-5%;animation-delay:-6s}
+.orb-3{width:280px;height:280px;background:radial-gradient(circle,rgba(138,74,42,.14),transparent 70%);top:40%;left:30%;animation-delay:-12s}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}100%{transform:translate(30px,40px) scale(1.12)}}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(200,165,90,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(200,165,90,.035) 1px,transparent 1px);background-size:80px 80px;pointer-events:none;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black,transparent)}
+.hero-content{position:relative;z-index:1;max-width:900px}
+.hero-eyebrow{display:flex;align-items:center;gap:1.2rem;margin-bottom:2rem}
+.hero-eyebrow-line{width:3rem;height:1px;background:var(--g);flex-shrink:0}
+.hero-eyebrow-text{font-family:var(--fm);font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--g)}
+h1{font-family:var(--fd);font-size:clamp(6rem,13vw,13rem);line-height:.88;letter-spacing:.04em;text-transform:uppercase;color:var(--w);margin-bottom:.3rem}
+h1 em{font-family:var(--fs);font-style:italic;font-weight:300;color:var(--g);font-size:clamp(4rem,9vw,9rem);display:block;letter-spacing:.06em}
+.hero-sub{margin-top:2.5rem;max-width:520px;font-size:1.15rem;font-weight:300;font-style:italic;color:var(--ash);line-height:1.9}
+.hero-actions{margin-top:3rem;display:flex;align-items:center;gap:2rem}
+.btn-primary{display:inline-flex;align-items:center;gap:.8rem;padding:.9rem 2.4rem;background:var(--g);color:var(--ink);font-family:var(--fm);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:background .25s,transform .25s}
+.btn-primary:hover{background:var(--g2);transform:translateX(4px)}
+.btn-outline{display:inline-flex;align-items:center;gap:.8rem;padding:.9rem 2.4rem;border:1px solid rgba(200,165,90,.35);color:var(--g);font-family:var(--fm);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:border-color .25s,background .25s}
+.btn-outline:hover{border-color:var(--g);background:rgba(200,165,90,.07)}
+.hero-stats{position:absolute;right:5rem;bottom:5rem;display:flex;flex-direction:column;gap:2rem;z-index:1}
+.stat{text-align:right}
+.stat-num{font-family:var(--fd);font-size:3rem;letter-spacing:.05em;color:var(--w);line-height:1}
+.stat-label{font-family:var(--fm);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);margin-top:.2rem}
+.hero-scroll-ind{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.6rem;z-index:1}
+.scroll-label{font-family:var(--fm);font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--fog)}
+.scroll-line{width:1px;height:3.5rem;background:linear-gradient(to bottom,var(--fog),transparent);animation:sp 2s ease-in-out infinite}
+@keyframes sp{0%,100%{opacity:.4}50%{opacity:1}}
+
+/* MARQUEE */
+.marquee-section{padding:2rem 0;background:var(--g);overflow:hidden}
+.marquee-track{display:flex;animation:ms 18s linear infinite;white-space:nowrap}
+.marquee-item{font-family:var(--fd);font-size:1.1rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ink);padding:0 2.5rem;display:inline-flex;align-items:center;gap:2.5rem}
+.marquee-item::after{content:'✦';font-size:.7rem;opacity:.5}
+@keyframes ms{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section{padding:9rem 5rem}
+.sec-label{font-family:var(--fm);font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--g);margin-bottom:.8rem}
+h2{font-family:var(--fd);font-size:clamp(3.5rem,7vw,7rem);line-height:.95;letter-spacing:.05em;text-transform:uppercase;color:var(--w)}
+h2 em{font-family:var(--fs);font-style:italic;font-weight:300;color:var(--g);font-size:clamp(2rem,4vw,4rem);letter-spacing:.08em;display:block}
+.gold-line{width:4rem;height:1px;background:var(--g);margin:1.5rem 0 3rem}
+
+/* ABOUT */
+#about{background:var(--ink2)}
+.about-wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:8rem;align-items:start}
+.about-portrait{position:relative}
+.portrait-deco{position:absolute;top:-1.5rem;left:-1.5rem;width:5rem;height:5rem;border-left:1px solid rgba(200,165,90,.25);border-top:1px solid rgba(200,165,90,.25)}
+.portrait-deco2{position:absolute;bottom:-1.5rem;right:-1.5rem;width:5rem;height:5rem;border-right:1px solid rgba(200,165,90,.25);border-bottom:1px solid rgba(200,165,90,.25)}
+.portrait-box{width:100%;aspect-ratio:4/5;background:var(--ink4);border:1px solid rgba(200,165,90,.12);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.portrait-box::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 30%,rgba(200,165,90,.08),transparent),linear-gradient(180deg,transparent 50%,rgba(6,6,8,.8) 100%)}
+.portrait-initials{font-family:var(--fd);font-size:11rem;color:rgba(200,165,90,.12);letter-spacing:.05em;line-height:1;position:relative;z-index:1}
+.portrait-tag{position:absolute;bottom:2rem;left:0;right:0;text-align:center;z-index:2}
+.portrait-tag span{font-family:var(--fm);font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--g);padding:.4rem 1rem;border:1px solid rgba(200,165,90,.25);background:rgba(6,6,8,.6)}
+.about-body p{font-size:1.1rem;color:#999;line-height:2;font-weight:300;margin-bottom:1.6rem}
+.about-body p strong{color:var(--cream);font-weight:400}
+.about-body p em{color:var(--g);font-style:italic}
+.about-facts{margin-top:3rem;display:grid;grid-template-columns:1fr 1fr;gap:1px;border:1px solid rgba(200,165,90,.1)}
+.fact{padding:1.4rem 1.6rem;background:var(--ink3);transition:background .25s}
+.fact:hover{background:var(--ink4)}
+.fact-label{font-family:var(--fm);font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--g3);margin-bottom:.3rem}
+.fact-val{font-family:var(--fs);font-size:1rem;color:var(--cream);font-weight:400}
+
+/* SERVICES */
+#services{background:var(--ink)}
+.services-intro{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:end;margin-bottom:5rem}
+.services-intro-text{font-size:1.05rem;color:var(--ash);line-height:2;font-weight:300;font-style:italic}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(200,165,90,.06)}
+.svc{padding:3rem 2.5rem 3.5rem;background:var(--ink);position:relative;overflow:hidden;transition:background .3s}
+.svc::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--g);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.8,.3,1)}
+.svc:hover{background:var(--ink2)}.svc:hover::after{transform:scaleX(1)}
+.svc-num{font-family:var(--fd);font-size:4.5rem;color:rgba(200,165,90,.07);line-height:1;margin-bottom:1.8rem;letter-spacing:-.02em;transition:color .3s}
+.svc:hover .svc-num{color:rgba(200,165,90,.13)}
+.svc-title{font-family:var(--fd);font-size:1.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--w);margin-bottom:1rem}
+.svc-desc{font-size:.92rem;color:var(--ash);line-height:1.85;font-style:italic;font-weight:300}
+.svc-icon{position:absolute;bottom:2rem;right:2rem;font-family:var(--fd);font-size:1.5rem;color:rgba(200,165,90,.15);letter-spacing:.1em}
+
+/* WORKS */
+#works{background:var(--ink2)}
+.works-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:5rem}
+.works-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.wk{position:relative;overflow:hidden;background:var(--ink3)}
+.wk.big{grid-column:span 2}
+.wk-thumb{width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;transition:transform .6s cubic-bezier(.2,.6,.3,1)}
+.wk.big .wk-thumb{aspect-ratio:21/8}
+.wk:hover .wk-thumb{transform:scale(1.04)}
+.wk-bg{position:absolute;inset:0;transition:opacity .4s}
+.wk-thumb-b1 .wk-bg{background:radial-gradient(ellipse at 30% 50%,#2A1F08,#0A0802)}
+.wk-thumb-b2 .wk-bg{background:radial-gradient(ellipse at 70% 30%,#080C1E,#050608)}
+.wk-thumb-b3 .wk-bg{background:radial-gradient(ellipse at 50% 70%,#0A1A0E,#050805)}
+.wk-thumb-b4 .wk-bg{background:radial-gradient(ellipse at 20% 80%,#1A0A08,#080505)}
+.wk-thumb-b5 .wk-bg{background:radial-gradient(ellipse at 80% 20%,#100820,#060508)}
+.wk-thumb-b6 .wk-bg{background:radial-gradient(ellipse at 40% 40%,#081018,#050608)}
+.wk-sym{position:absolute;font-size:4rem;opacity:.15;color:var(--g);font-family:var(--fd);letter-spacing:.1em;z-index:1}
+.wk-label-float{position:absolute;top:1.5rem;left:1.5rem;z-index:2;font-family:var(--fm);font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--g);background:rgba(6,6,8,.75);padding:.3rem .8rem;border:1px solid rgba(200,165,90,.2)}
+.wk-overlay{position:absolute;inset:0;z-index:3;background:rgba(6,6,8,.78);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .4s}
+.wk:hover .wk-overlay{opacity:1}
+.wk-view{font-family:var(--fm);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--g);border:1px solid rgba(200,165,90,.5);padding:.7rem 1.8rem;text-decoration:none;transition:background .2s,color .2s}
+.wk-view:hover{background:var(--g);color:var(--ink)}
+.wk-info{padding:1.6rem 2rem 2rem}
+.wk-cat{font-family:var(--fm);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--g);margin-bottom:.4rem}
+.wk-title{font-family:var(--fd);font-size:1.5rem;letter-spacing:.06em;text-transform:uppercase;color:var(--w);margin-bottom:.5rem}
+.wk-desc{font-size:.88rem;color:var(--ash);line-height:1.85;font-style:italic;font-weight:300}
+
+/* SKILLS */
+#skills{background:var(--ink)}
+.skills-wrap{display:grid;grid-template-columns:1.2fr 1.8fr;gap:8rem;align-items:start}
+.skills-left p{font-size:1.05rem;color:var(--ash);line-height:2;font-style:italic;font-weight:300;margin-top:1rem}
+.tools-grid{margin-top:2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(200,165,90,.06)}
+.tool{padding:1rem 1.2rem;background:var(--ink);font-family:var(--fm);font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--ash);display:flex;align-items:center;gap:.7rem;transition:background .25s,color .25s}
+.tool:hover{background:var(--ink2);color:var(--g)}
+.tool-dot{width:4px;height:4px;border-radius:50%;background:var(--g3);flex-shrink:0;transition:background .25s}
+.tool:hover .tool-dot{background:var(--g)}
+.skill-bars{display:flex;flex-direction:column;gap:2.5rem}
+.sk{display:flex;flex-direction:column;gap:.7rem}
+.sk-head{display:flex;justify-content:space-between;align-items:baseline}
+.sk-name{font-family:var(--fm);font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cream)}
+.sk-pct{font-family:var(--fd);font-size:1.4rem;color:var(--g);letter-spacing:.05em}
+.sk-track{height:2px;background:var(--ink4);position:relative}
+.sk-fill{height:100%;background:linear-gradient(90deg,var(--g4),var(--g2));transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.8,.3,1);transition-delay:var(--d,0s)}
+.sk-fill.animate{transform:scaleX(1)}
+
+/* QUOTE BAND */
+#quote-band{padding:7rem 5rem;background:var(--ink2);position:relative;overflow:hidden}
+.quote-bg{position:absolute;font-family:var(--fd);font-size:clamp(8rem,18vw,20rem);color:rgba(200,165,90,.03);top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;letter-spacing:.05em}
+blockquote{max-width:860px;margin:0 auto;text-align:center;position:relative;z-index:1}
+blockquote p{font-family:var(--fs);font-size:clamp(1.6rem,3.5vw,2.8rem);font-weight:300;font-style:italic;line-height:1.5;color:var(--cream);margin-bottom:2rem}
+blockquote cite{font-family:var(--fm);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--g);font-style:normal}
+
+/* CONTACT */
+#contact{background:var(--ink)}
+.contact-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:7rem}
+.contact-left h2{margin-bottom:1rem}
+.contact-tagline{font-size:1.1rem;font-style:italic;font-weight:300;color:var(--ash);line-height:1.9;margin-bottom:3.5rem}
+.contact-items{display:flex;flex-direction:column}
+.ci{display:flex;align-items:flex-start;gap:1.5rem;padding:1.4rem 0;border-bottom:1px solid rgba(200,165,90,.08);transition:padding .25s}
+.ci:first-child{border-top:1px solid rgba(200,165,90,.08)}
+.ci:hover{padding-left:.5rem}
+.ci-icon{width:2.8rem;height:2.8rem;border:1px solid rgba(200,165,90,.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.9rem;color:var(--g);transition:background .25s,border-color .25s}
+.ci:hover .ci-icon{background:var(--g);color:var(--ink);border-color:var(--g)}
+.ci-body label{font-family:var(--fm);font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--g3);display:block;margin-bottom:.2rem}
+.ci-body span{font-family:var(--fs);font-size:1rem;color:var(--cream);font-weight:400}
+.contact-form{display:flex;flex-direction:column;gap:1.8rem}
+.fg{display:flex;flex-direction:column;gap:.5rem}
+.fg label{font-family:var(--fm);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--fog)}
+.fg input,.fg textarea{background:var(--ink3);border:1px solid rgba(200,165,90,.1);color:var(--cream);padding:.85rem 1.2rem;font-family:var(--fs);font-size:.95rem;font-weight:300;outline:none;transition:border-color .25s,background .25s;resize:none;appearance:none}
+.fg input:focus,.fg textarea:focus{border-color:rgba(200,165,90,.4);background:var(--ink4)}
+.fg textarea{min-height:130px}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.btn-submit{align-self:flex-start;padding:.9rem 2.5rem;background:var(--g);color:var(--ink);font-family:var(--fm);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;border:none;transition:background .25s,letter-spacing .25s}
+.btn-submit:hover{background:var(--g2);letter-spacing:.22em}
+
+/* FOOTER */
+footer{padding:3.5rem 5rem;background:var(--ink2);border-top:1px solid rgba(200,165,90,.07)}
+.footer-inner{display:flex;align-items:center;justify-content:space-between}
+.footer-logo{font-family:var(--fd);font-size:1.4rem;letter-spacing:.18em;color:var(--g)}
+.footer-mid{display:flex;gap:2.5rem}
+.footer-mid a{font-family:var(--fm);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--fog);text-decoration:none;transition:color .2s}
+.footer-mid a:hover{color:var(--g)}
+.footer-copy{font-family:var(--fm);font-size:.58rem;letter-spacing:.12em;color:var(--fog);text-transform:uppercase}
+
+/* REVEAL */
+.r{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.6,.3,1)}
+.r.on{opacity:1;transform:none}
+.r-left{opacity:0;transform:translateX(-28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.6,.3,1)}
+.r-left.on{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  nav{padding:1.2rem 2rem}.nav-links,.nav-cta{display:none}
+  #hero,section,#quote-band{padding:6rem 2rem}
+  .about-wrap,.services-intro,.skills-wrap,.contact-wrap{grid-template-columns:1fr;gap:3rem}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .works-grid{grid-template-columns:1fr}.wk.big{grid-column:span 1}.wk.big .wk-thumb{aspect-ratio:16/9}
+  .hero-stats{position:static;flex-direction:row;margin-top:3rem;gap:3rem}.stat{text-align:left}
+  .footer-inner{flex-direction:column;gap:1.5rem;text-align:center}.footer-mid{justify-content:center}
+}
+@media(max-width:640px){
+  .services-grid,.tools-grid,.fg-row,.about-facts{grid-template-columns:1fr}
+  .works-header{flex-direction:column;align-items:flex-start;gap:1rem}
+}
+</style>
+</head>
+<body>
+<div id="cur"></div>
+<div id="cur-r"></div>
+
+<nav>
+  <a href="#hero" class="nav-logo">IUH</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#works">Works</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Hire Me</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow r">
+      <div class="hero-eyebrow-line"></div>
+      <div class="hero-eyebrow-text">Graphic Designer &amp; Visual Artist · Kashmir</div>
+    </div>
+    <h1 class="r" style="transition-delay:.1s">Inam<em>Ul Haq</em></h1>
+    <p class="hero-sub r" style="transition-delay:.2s">Crafting bold visual identities and timeless design experiences rooted in the soul of Kashmir.</p>
+    <div class="hero-actions r" style="transition-delay:.3s">
+      <a href="#works" class="btn-primary">View My Work →</a>
+      <a href="#contact" class="btn-outline">Let's Collaborate</a>
+    </div>
+  </div>
+  <div class="hero-stats r" style="transition-delay:.45s">
+    <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Projects Done</div></div>
+    <div class="stat"><div class="stat-num">4+</div><div class="stat-label">Years Exp.</div></div>
+    <div class="stat"><div class="stat-num">30+</div><div class="stat-label">Happy Clients</div></div>
+  </div>
+  <div class="hero-scroll-ind">
+    <div class="scroll-label">Scroll</div>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item">Brand Identity</span><span class="marquee-item">Print Design</span><span class="marquee-item">Social Media</span><span class="marquee-item">Logo Design</span><span class="marquee-item">Illustration</span><span class="marquee-item">UI Design</span><span class="marquee-item">Typography</span>
+    <span class="marquee-item">Brand Identity</span><span class="marquee-item">Print Design</span><span class="marquee-item">Social Media</span><span class="marquee-item">Logo Design</span><span class="marquee-item">Illustration</span><span class="marquee-item">UI Design</span><span class="marquee-item">Typography</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-wrap">
+    <div class="about-portrait r-left">
+      <div class="portrait-deco"></div>
+      <div class="portrait-deco2"></div>
+      <div class="portrait-box">
+        <div class="portrait-initials">IUH</div>
+        <div class="portrait-tag"><span>Available for Projects</span></div>
+      </div>
+    </div>
+    <div class="about-body">
+      <div class="sec-label r">About Me</div>
+      <h2 class="r" style="transition-delay:.08s">The<br><em>Designer</em></h2>
+      <div class="gold-line r" style="transition-delay:.12s"></div>
+      <div class="r" style="transition-delay:.16s">
+        <p>I'm <strong>Inam Ul Haq</strong>, a graphic designer with a sharp eye for aesthetics and a deep passion for visual storytelling. Every curve, colour, and composition has intention behind it.</p>
+        <p>From crafting brand identities to designing immersive campaigns, I bring ideas to life with precision and soul. My work draws from the <em>rich artistic heritage of Kashmir</em> and is shaped by contemporary global design.</p>
+        <p>I believe great design is not just art — it is the silent voice of a brand.</p>
+      </div>
+      <div class="about-facts r" style="transition-delay:.22s">
+        <div class="fact"><div class="fact-label">Full Name</div><div class="fact-val">Inam Ul Haq</div></div>
+        <div class="fact"><div class="fact-label">Location</div><div class="fact-val">Mattan Chowk, Anantnag</div></div>
+        <div class="fact"><div class="fact-label">Phone</div><div class="fact-val">+91 9469762590</div></div>
+        <div class="fact"><div class="fact-label">Email</div><div class="fact-val">inamu3174@gmail.com</div></div>
+        <div class="fact"><div class="fact-label">Based In</div><div class="fact-val">Kashmir, India</div></div>
+        <div class="fact"><div class="fact-label">Availability</div><div class="fact-val">Open to Projects</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-intro">
+    <div>
+      <div class="sec-label r">What I Do</div>
+      <h2 class="r" style="transition-delay:.08s">My<br><em>Services</em></h2>
+    </div>
+    <p class="services-intro-text r" style="transition-delay:.12s">From the first sketch to the final pixel — I craft design solutions that are strategic, beautiful, and built to last. Each project is approached with rigour and creative ambition.</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc r"><div class="svc-num">01</div><div class="svc-title">Brand Identity</div><p class="svc-desc">Complete visual systems — logos, colour palettes, typography, and guidelines that make brands unforgettable and instantly recognisable.</p><div class="svc-icon">◈</div></div>
+    <div class="svc r"><div class="svc-num">02</div><div class="svc-title">Print Design</div><p class="svc-desc">Business cards, brochures, packaging, billboards — print materials that command attention and communicate with elegance and clarity.</p><div class="svc-icon">▦</div></div>
+    <div class="svc r"><div class="svc-num">03</div><div class="svc-title">Social Media</div><p class="svc-desc">Scroll-stopping content systems for Instagram, Facebook and beyond — consistent, vibrant, and on-brand across every touchpoint.</p><div class="svc-icon">❋</div></div>
+    <div class="svc r"><div class="svc-num">04</div><div class="svc-title">Poster &amp; Flyer</div><p class="svc-desc">Bold event posters, promotional flyers, and cultural materials that make an impact and drive real audience engagement.</p><div class="svc-icon">◉</div></div>
+    <div class="svc r"><div class="svc-num">05</div><div class="svc-title">UI / Digital</div><p class="svc-desc">Clean, modern digital interfaces and web visuals — blending functional clarity with striking visual design for digital experiences.</p><div class="svc-icon">▣</div></div>
+    <div class="svc r"><div class="svc-num">06</div><div class="svc-title">Illustration</div><p class="svc-desc">Custom illustrations, icons, and vector artwork that bring unique depth and character to brands, publications, and campaigns.</p><div class="svc-icon">⬡</div></div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section id="works">
+  <div class="works-header">
+    <div>
+      <div class="sec-label r">Portfolio</div>
+      <h2 class="r" style="transition-delay:.08s">Selected<br><em>Works</em></h2>
+    </div>
+    <a href="#contact" class="btn-outline r" style="transition-delay:.12s">Start a Project →</a>
+  </div>
+  <div class="works-grid">
+    <div class="wk big r">
+      <div class="wk-thumb wk-thumb-b1"><div class="wk-bg"></div><div class="wk-sym">◈</div><div class="wk-label-float">Featured</div><div class="wk-overlay"><a href="#" class="wk-view">View Project</a></div></div>
+      <div class="wk-info"><div class="wk-cat">Branding / Identity</div><div class="wk-title">Kashmir Roots — Brand Identity</div><p class="wk-desc">Complete visual identity for a Kashmiri artisan brand — logo, colour system, packaging and brand guidelines inspired by traditional motifs and contemporary minimalism.</p></div>
+    </div>
+    <div class="wk r">
+      <div class="wk-thumb wk-thumb-b2"><div class="wk-bg"></div><div class="wk-sym">▦</div><div class="wk-label-float">Print</div><div class="wk-overlay"><a href="#" class="wk-view">View Project</a></div></div>
+      <div class="wk-info"><div class="wk-cat">Print Design</div><div class="wk-title">Event Poster Series</div><p class="wk-desc">Bold, typographic-driven posters for cultural events and local festivals in Anantnag — rich composition meets raw energy.</p></div>
+    </div>
+    <div class="wk r">
+      <div class="wk-thumb wk-thumb-b3"><div class="wk-bg"></div><div class="wk-sym">❋</div><div class="wk-label-float">Social</div><div class="wk-overlay"><a href="#" class="wk-view">View Project</a></div></div>
+      <div class="wk-info"><div class="wk-cat">Social Media Design</div><div class="wk-title">Restaurant Social Kit</div><p class="wk-desc">Complete social media system — Instagram posts, story templates and reel covers with warm, inviting visual language.</p></div>
+    </div>
+    <div class="wk r">
+      <div class="wk-thumb wk-thumb-b4"><div class="wk-bg"></div><div class="wk-sym">◉</div><div class="wk-label-float">Logos</div><div class="wk-overlay"><a href="#" class="wk-view">View Project</a></div></div>
+      <div class="wk-info"><div class="wk-cat">Logo / Branding</div><div class="wk-title">Logo Collection Vol. 1</div><p class="wk-desc">A curated collection of logos for local businesses — from sleek wordmarks to bold geometric emblems with strong visual identity.</p></div>
+    </div>
+    <div class="wk r">
+      <div class="wk-thumb wk-thumb-b5"><div class="wk-bg"></div><div class="wk-sym">⬡</div><div class="wk-label-float">Illustration</div><div class="wk-overlay"><a href="#" class="wk-view">View Project</a></div></div>
+      <div class="wk-info"><div class="wk-cat">Illustration</div><div class="wk-title">Kashmir Valley Illustrations</div><p class="wk-desc">Vector illustrations depicting the landscapes, culture and heritage of the Kashmir Valley in a bold, editorial graphic style.</p></div>
+    </div>
+    <div class="wk r">
+      <div class="wk-thumb wk-thumb-b6"><div class="wk-bg"></div><div class="wk-sym">▣</div><div class="wk-label-float">UI</div><div class="wk-overlay"><a href="#" class="wk-view">View Project</a></div></div>
+      <div class="wk-info"><div class="wk-cat">UI / Digital</div><div class="wk-title">Tourism App UI Concept</div><p class="wk-desc">Dark, immersive UI concept for a Kashmir tourism app — stunning visual hierarchy and rich photography integration.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-wrap">
+    <div class="skills-left">
+      <div class="sec-label r">Expertise</div>
+      <h2 class="r" style="transition-delay:.08s">My<br><em>Skills</em></h2>
+      <div class="gold-line r" style="transition-delay:.12s"></div>
+      <p class="r" style="transition-delay:.16s">My toolkit spans the full spectrum of graphic design — from conceptual strategy to hands-on execution across both digital and print mediums.</p>
+      <div class="tools-grid r" style="transition-delay:.22s">
+        <div class="tool"><div class="tool-dot"></div>Adobe Photoshop</div>
+        <div class="tool"><div class="tool-dot"></div>Adobe Illustrator</div>
+        <div class="tool"><div class="tool-dot"></div>Adobe InDesign</div>
+        <div class="tool"><div class="tool-dot"></div>Figma</div>
+        <div class="tool"><div class="tool-dot"></div>Canva Pro</div>
+        <div class="tool"><div class="tool-dot"></div>After Effects</div>
+      </div>
+    </div>
+    <div class="skill-bars r" style="transition-delay:.1s">
+      <div class="sk"><div class="sk-head"><span class="sk-name">Adobe Photoshop</span><span class="sk-pct">95%</span></div><div class="sk-track"><div class="sk-fill" style="width:95%;--d:.1s"></div></div></div>
+      <div class="sk"><div class="sk-head"><span class="sk-name">Adobe Illustrator</span><span class="sk-pct">90%</span></div><div class="sk-track"><div class="sk-fill" style="width:90%;--d:.2s"></div></div></div>
+      <div class="sk"><div class="sk-head"><span class="sk-name">Brand Identity Design</span><span class="sk-pct">92%</span></div><div class="sk-track"><div class="sk-fill" style="width:92%;--d:.3s"></div></div></div>
+      <div class="sk"><div class="sk-head"><span class="sk-name">Figma / UI Design</span><span class="sk-pct">88%</span></div><div class="sk-track"><div class="sk-fill" style="width:88%;--d:.4s"></div></div></div>
+      <div class="sk"><div class="sk-head"><span class="sk-name">Adobe InDesign</span><span class="sk-pct">85%</span></div><div class="sk-track"><div class="sk-fill" style="width:85%;--d:.5s"></div></div></div>
+      <div class="sk"><div class="sk-head"><span class="sk-name">Typography</span><span class="sk-pct">93%</span></div><div class="sk-track"><div class="sk-fill" style="width:93%;--d:.6s"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE BAND -->
+<div id="quote-band">
+  <div class="quote-bg">DESIGN</div>
+  <blockquote class="r">
+    <p>"Design is not just what it looks like and feels like — design is how it works, how it speaks, how it makes people feel."</p>
+    <cite>— Inam Ul Haq · Graphic Designer · Kashmir</cite>
+  </blockquote>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="contact-left">
+      <div class="sec-label r">Get In Touch</div>
+      <div class="gold-line r" style="transition-delay:.06s"></div>
+      <h2 class="r" style="transition-delay:.1s">Let's<br><em>Create</em></h2>
+      <p class="contact-tagline r" style="transition-delay:.16s">Have a project in mind? I'd love to hear about it. Let's build something extraordinary together.</p>
+      <div class="contact-items r" style="transition-delay:.2s">
+        <div class="ci"><div class="ci-icon">📍</div><div class="ci-body"><label>Address</label><span>Mattan Chowk, Anantnag, Kashmir</span></div></div>
+        <div class="ci"><div class="ci-icon">📞</div><div class="ci-body"><label>Phone / WhatsApp</label><span>+91 9469762590</span></div></div>
+        <div class="ci"><div class="ci-icon">✉</div><div class="ci-body"><label>Email</label><span>inamu3174@gmail.com</span></div></div>
+        <div class="ci"><div class="ci-icon">◎</div><div class="ci-body"><label>Availability</label><span>Open to Freelance &amp; Full-time</span></div></div>
+      </div>
+    </div>
+    <div class="r" style="transition-delay:.12s">
+      <form class="contact-form" onsubmit="return false;">
+        <div class="fg-row">
+          <div class="fg"><label>Your Name</label><input type="text" placeholder="Full name"></div>
+          <div class="fg"><label>Phone / WhatsApp</label><input type="tel" placeholder="+91 00000 00000"></div>
+        </div>
+        <div class="fg"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+        <div class="fg"><label>Project Type</label><input type="text" placeholder="e.g. Brand Identity, Poster, Social Media Kit"></div>
+        <div class="fg"><label>Your Message</label><textarea placeholder="Tell me about your vision and project goals..."></textarea></div>
+        <button class="btn-submit">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Inam Ul Haq</div>
+    <div class="footer-mid">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#works">Works</a><a href="#contact">Contact</a>
+    </div>
+    <div class="footer-copy">© 2025 · Graphic Designer · Anantnag, Kashmir</div>
+  </div>
+</footer>
+
+<script>
+const cur=document.getElementById('cur'),curR=document.getElementById('cur-r');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.transform=`translate(${mx-4}px,${my-4}px)`});
+(function loop(){rx+=(mx-rx-16)*.1;ry+=(my-ry-16)*.1;curR.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(loop)})();
+document.querySelectorAll('a,button').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.width='18px';cur.style.height='18px';curR.style.opacity='1'});
+  el.addEventListener('mouseleave',()=>{cur.style.width='8px';cur.style.height='8px';curR.style.opacity='0.5'});
+});
+
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:0.1});
+document.querySelectorAll('.r,.r-left').forEach(el=>io.observe(el));
+
+const sio=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.sk-fill').forEach(f=>f.classList.add('animate'));sio.unobserve(e.target)}})},{threshold:0.3});
+const sb=document.querySelector('.skill-bars');if(sb)sio.observe(sb);
+
+document.querySelectorAll('.services-grid,.works-grid').forEach(g=>{[...g.children].forEach((c,i)=>{c.style.transitionDelay=`${i*0.07}s`})});
+
+const secs=document.querySelectorAll('section[id]'),nls=document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll',()=>{let c='';secs.forEach(s=>{if(scrollY>=s.offsetTop-120)c=s.id});nls.forEach(a=>{a.style.color=a.getAttribute('href')==='#'+c?'var(--g)':''})},{passive:true});
+</script>
+</body>
+</html>
